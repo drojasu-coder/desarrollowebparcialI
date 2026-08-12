@@ -28,6 +28,7 @@ app.get("/", (req, res) => {
 });
 
 require("./app/routes/pelicula.route")(app);
+require("./app/routes/usuario.route")(app);
 
 const PORT = process.env.PORT || 8081;
 app.listen(PORT, () => {

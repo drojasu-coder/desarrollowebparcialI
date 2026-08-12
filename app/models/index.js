@@ -35,5 +35,6 @@ db.Sequelize = Sequelize;
 db.sequelize = sequelize;
 
 db.peliculas = require("./pelicula.model.js")(sequelize, Sequelize);
+db.usuarios = require("./usuario.model.js")(sequelize, Sequelize);
 
 module.exports = db;
